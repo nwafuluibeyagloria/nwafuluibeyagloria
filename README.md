@@ -6,6 +6,7 @@
 - I'm open to opportunities.
 - Ask me about anything on crm workflow & automation, I will respond immediately. However, Power BI, Excel and Tableau are my favourite data analytics tools.
 - 😄 Pronouns: She
+- How to reach me [LinkedIn](https://www.linkedin.com/in/obianuju-nwafuluibeya)
 - ⚡ Fun fact: I love upskilling myself on different types of CRM tools.
 
 
