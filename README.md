@@ -5,7 +5,6 @@
 - I specialize in crm tools such as Zapier, Airtable, Monday.com, Make.com, Freshdesk, Hubspot, Click-up, Asana, Trello, Zendesk, Shopify, and so many others 😄
 - I'm open to opportunities.
 - Ask me about anything on crm workflow & automation, I will respond immediately. However, Power BI, Excel and Tableau are my favourite data analytics tools.
-- 📫 How to reach me [here](www.linkedin.com/in/obianuju-nwafuluibeya)
 - 😄 Pronouns: She
 - ⚡ Fun fact: I love upskilling myself on different types of CRM tools.
 
