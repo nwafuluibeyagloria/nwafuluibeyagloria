@@ -1,8 +1,8 @@
-# - 👋 Hi, I’m Nwafuluibeya Gloria.
-## - 👀 I’m interested in CRM automation & integration, customer support, data analysis, and virtual assistant.
-- 🌱 I’m currently learning n8n and Go-Highlevel
+# - 👋 Hi, I’m Obianuju Gloria Nwafuluibeya.
+## - 👀 I’m a CRM automation & integration expert, customer support, data analysis, and virtual assistant.
+- 🌱 I’m an automation expert in GoHighLevel, n8n, Zapier and ClickUp.
 - 💞️ I’m looking to collaborate with companies, organizations or even individuals to solve their problems by automating their systems.
-- I specialize in crm tools such as Zapier, Airtable, Monday.com, Make.com, Freshdesk, Hubspot, Click-up, Asana, Trello, Zendesk, Shopify, and so many others 😄
+- I specialize in crm tools such as Zapier, Airtable, Monday.com, Make.com, Freshdesk, HubSpot, ClickUp, Asana, Trello, Zendesk, Shopify, and so many others 😄
 - I'm open to opportunities.
 - Ask me about anything on crm workflow & automation, I will respond immediately. However, Power BI, Excel and Tableau are my favourite data analytics tools.
 - 😄 Pronouns: She
