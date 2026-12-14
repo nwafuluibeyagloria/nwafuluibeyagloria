@@ -1,4 +1,4 @@
-# - 👋 Hi, I’m Obianuju Gloria Nwafuluibeya.
+# - 👋 Hi, I’m Obianuju Gloria Nwafuluibeya-Ofoedu
 ## - 👀 I’m a CRM automation & integration expert, customer support, data analysis, and virtual assistant.
 - 🌱 I’m an automation expert in GoHighLevel, n8n, Zapier and ClickUp.
 - 💞️ I’m looking to collaborate with companies, organizations or even individuals to solve their problems by automating their systems.
