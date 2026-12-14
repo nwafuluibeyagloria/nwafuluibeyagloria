@@ -22,9 +22,16 @@ My Skills
 - Technical Support
 - Information Management
 - Administrative Assistance
-- Google Workspace Automation
+- Google Workspace
+- Microsoft Office 365
 - Business Process Optimization
 - System Builder
+- Google Workspace Automation
+- SQL
+- Power BI
+- Tableau
+- Apps Script
+- java Scriot
 
 <!---
 nwafuluibeyagloria/nwafuluibeyagloria is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
