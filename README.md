@@ -23,6 +23,8 @@ My Skills
 - Information Management
 - Administrative Assistance
 - Google Workspace Automation
+- Business Process Optimization
+- System Builder
 
 <!---
 nwafuluibeyagloria/nwafuluibeyagloria is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
